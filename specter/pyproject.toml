@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specter-public-records"
+version = "0.1.0"
+description = "Auditable OSINT and FOIA public-record research engine"
+requires-python = ">=3.11"
+
+[project.scripts]
+specter = "specter.cli:main"
