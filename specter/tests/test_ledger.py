@@ -14,4 +14,4 @@ def test_ledger_initializes(tmp_path: Path) -> None:
 def test_sha256(tmp_path: Path) -> None:
     path = tmp_path / "record.txt"
     path.write_bytes(b"specter")
-    assert sha256_file(path) == "5c7f7d5c8e2e1c5a6f7f7b5b1d6b5e5c0e6f6a7b9f5f5f9b2a8b4b4f2a7a9e5b"
+    assert sha256_file(path) == "1b2ee055072ad7f68c05a828393967d407ea160383daae962112166979008bac"
